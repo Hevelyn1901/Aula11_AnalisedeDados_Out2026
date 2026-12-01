@@ -17,6 +17,7 @@ try:
     else:
         saldo -= valor_saque
         print(f'Saque realizado com sucesso!')
+        print(f'Saldo restante: R$ {saldo}')
 
 except ValueError:
     print('Erro: digite um valor numérico válido.')
